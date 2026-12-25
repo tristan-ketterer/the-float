@@ -25,7 +25,7 @@ const clock=t=>{const m=9*60+Math.min(t,480),H=m/60|0;return`${(H-1)%12+1}:${Str
 
 /* every number in the game lives on something in the room */
 const REPW=['Nobody would lend you a pencil.','People have started to talk.','People are a bit careful with you.','People think you’re all right.','People speak well of you.','People would trust you with their house.'];
-function rails(){market(S);judge9(S);plaque9();mach9();money();const v=S.v,over=S.ph=='over',cur=v&&S.ppl[v.id]?v.p:null;
+function rails(){{const c=$('#case');c.dataset.tip=c.dataset.tip.replace(/when (two|three) people/,`when ${THREE(S)} people`)}market(S);judge9(S);plaque9();mach9();money();const v=S.v,over=S.ph=='over',cur=v&&S.ppl[v.id]?v.p:null;
  $('#cal').innerHTML=`<small>${mon9(S.day)} ${date9(S.day).getFullYear()}</small><b>${dnum(S.day)}</b><i>${DAYS[S.day]}</i><span>${over?'':S.ph=='evening'?'Evening':clock(S.t)}</span>`;
  const kn=truth(S).length;$('#know').innerHTML=`${[0,1,2].slice(0,limit9(S)).map(i=>`<i class="${i<kn?'on':''}"></i>`).join('')}<span>${kn} of ${limit9(S)} know</span>`;$('#know').classList.toggle('hot',kn>=limit9(S)-1);
  bar9($('#bar'));$('#need').textContent=S.debt<=0?S.day<5?'Mr Vane is paid':'Paid until Monday':'';if(S.debt>0)$('#need').innerHTML=`<span class="long9">${$$$(S.paidV)} of ${$$$(goal9(S))} paid. </span>${togo9()}`;$('#till').dataset.tip=`Your money. The bar is what Mr Vane wants: green is paid, and gold is what you’ve got in the till. ${S.won?'Fill it by Friday night, every week.':'Fill it by the second Friday to win.'} Click to see where your money came from.`;police9();
