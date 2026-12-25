@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The Float</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Jersey+20&display=swap">
+<link rel="stylesheet" href="queue.css">
+</head><body>
+<h1 class="sr">The Float</h1>
+<main class="room" id="stage" aria-label="Your office">
+ <canvas id="scene" width="640" height="360" role="img" aria-label="Your office, with an open door onto the stairs"></canvas>
+ <div id="pop" aria-hidden="true"></div>
+ <section class="m" id="cal" data-tip="The date, and the time." aria-label="Calendar"></section>
+ <button class="m" id="till" data-tip="Your money. The bar is what Mr Vane wants: green is paid, and gold is what you’ve got in the till. Fill it by the second Friday to win. Click to see where your money came from."><b id="cash"></b><span class="bar" id="bar"><i></i></span><span id="need"></span></button>
+ <section class="m" id="owe" data-tip="What you’ve promised to pay back this week, day by day. The dotted line is the money in your till. A red bar is more than you have." aria-label="What you owe"><button class="lean8" aria-label="Look at what you owe"></button><svg id="owed" role="img"></svg></section>
+ <section class="m" id="repBox" data-tip="Your good name." aria-label="Your good name"><div id="rep" role="img"></div></section>
+ <section class="m" id="brk" hidden aria-label="The window behind you"></section>
+ <button class="m" id="mach" data-tip="Your skills machine. Practise something, and it offers you new abilities. The lamp flashes when there’s something new, and glows when you can afford something. You get 2 tokens every morning."><b></b><i></i><span></span></button>
+ <section class="m" id="case" data-tip="Your house of cards. Each lie that people still believe is a card. It leans when people have doubts, and it falls when three people know the truth. Click to see what’s shaking it." aria-label="Your house of cards"><canvas id="cards" width="118" height="88" role="img" aria-label="A house of cards"></canvas><p id="cardNote"></p><div id="know"></div><button id="caseB" aria-label="What’s shaking the house of cards?"></button></section>
+ <section class="m" id="mkBox" aria-label="The market"><button class="lean8" aria-label="Look at the market"></button><div id="mk"></div><svg id="mole" role="img"></svg><p id="tape" hidden></p><p id="moleT"></p><div class="two"><button id="buyS" aria-expanded="false" aria-controls="amt9">Buy</button><button id="shortS" aria-expanded="false" aria-controls="amt9">Short</button><button id="sellS">Sell all</button></div></section>
+ <div class="lean9" id="lean9" hidden></div>
+ <div id="note9" role="status" hidden></div>
+ <div id="amt9" role="dialog" aria-label="How much?" hidden></div>
+ <section class="m" id="buzz" data-tip="Mavis is on the front desk downstairs. She sends people up when you press the button." aria-label="Intercom"><p id="buzzT"></p><button id="buzzB">Send up</button></section>
+ <section class="m" id="index" hidden aria-label="Card index machine"></section>
+ <section class="m" id="scan" hidden data-tip="Your police scanner." aria-label="Police scanner"></section>
+ <section class="m" id="cop" aria-label="The police"></section>
+ <section class="m" id="radio" aria-label="Settings"><button class="lean8" aria-label="The wireless: music, letters, awards and help"></button><button id="mus" aria-pressed="true">Music on</button><button id="snd" aria-pressed="true">Sounds on</button><button id="fol">Letters</button><button id="aws">Awards</button><button id="how">How to play</button></section>
+ <div id="paper" hidden></div>
+ <p id="live" class="sr" aria-live="polite"></p>
+ <section class="m talk" id="talk"><b id="name"></b><p id="say"></p><p id="x"></p></section>
+ <button id="hand9" hidden aria-label="Take the papers"></button>
+ <div id="docs" hidden></div>
+ <section class="m" id="pick" aria-label="What you can do"><p id="ask"></p><div id="chair" hidden></div><div id="fuse" hidden aria-hidden="true"><i></i></div><div id="opts"></div><div id="acts"></div></section>
+ <section class="m" id="drawer" aria-label="Your drawer"><div id="kit9" aria-label="Things people have given you"></div><div id="items"></div><div id="tag9"><p id="itip" aria-live="polite"></p><button id="useB" hidden></button></div></section>
+ <section class="m" id="book9" aria-label="People you know"><button class="lean8" aria-label="Read about the people you know"></button><h2>People you know</h2><p id="bookn"></p><ul id="ledger"></ul></section>
+ <section id="town" hidden aria-label="The town"><canvas id="tmap" width="640" height="360" role="img" aria-label="A map of the town at night"></canvas><div id="tpins"></div><div id="thud"></div><div id="tplace" hidden><canvas id="tart" width="640" height="190" aria-hidden="true"></canvas><h2 id="tname"></h2><p id="tsay" aria-live="polite"></p><p id="tx"></p><div id="tact"></div><div id="tback"></div></div></section>
+ <div id="over" hidden></div><div id="back9" aria-hidden="true"></div><div id="aw9" role="status" hidden></div>
+</main>
+<dialog id="help" aria-label="How to play"></dialog>
+<dialog id="roll" aria-label="Where your money came from"></dialog>
+<dialog id="mach9" aria-label="The skills machine"></dialog>
+<dialog id="cab9" aria-label="Awards"></dialog>
+<dialog id="folio" aria-label="Desmond’s letters"></dialog>
+<div id="ring9" hidden></div><aside id="coach" hidden aria-live="polite"></aside>
+<script src="music.js"></script><script src="ink.js"></script><script src="art.js"></script><script src="faces.js"></script><script src="items.js"></script><script src="people.js"></script><script src="excuses.js"></script><script src="papers.js"></script><script src="market.js"></script><script src="rules.js"></script><script src="city.js"></script><script src="awards.js"></script><script src="tale.js"></script><script src="room.js"></script><script src="walk.js"></script><script src="stage.js"></script><script src="desk.js"></script><script src="talks.js"></script><script src="games9.js"></script><script src="townart.js"></script>
+<script src="rooms.js"></script><script src="toys.js"></script><script src="office9.js"></script><script src="act9.js"></script>
+<script src="town.js"></script><script src="mach9.js"></script><script src="kit9.js"></script><script src="fx9.js"></script><script src="tutor.js"></script><script src="queue.js"></script><script src="hold9.js"></script>
+</body></html>

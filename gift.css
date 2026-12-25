@@ -1,0 +1,30 @@
+*{box-sizing:border-box;margin:0}html{background:#0c0e1c;scroll-behavior:smooth}
+body{font-family:"DotGothic16",ui-monospace,Menlo,Consolas,monospace;color:#f4ead2;background:#0c0e1c;-webkit-font-smoothing:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#street{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden}
+#view{position:absolute;image-rendering:pixelated}
+#hello,#inside{position:absolute;left:0;right:0;top:0;z-index:2;display:flex;flex-direction:column;align-items:center;gap:clamp(8px,1.6vh,18px);padding:clamp(14px,4vh,44px) 18px 0;text-align:center}
+#hello{pointer-events:none}#hello h1,#inside h2{width:min(92vw,780px,98vh);line-height:0}#hello canvas,#inside canvas{width:100%;image-rendering:pixelated}
+#hello p,#inside p{font-size:clamp(17px,1.5vw,22px);line-height:1.45;max-width:36em;text-shadow:0 2px 0 #0a0b18,0 0 10px #0a0b18,2px 0 0 #0a0b18,-2px 0 0 #0a0b18}
+#inside{padding-top:0;background:linear-gradient(#0a0b18f2 0,#0a0b18e0 62%,#0a0b1800);padding-bottom:70px}#inside h2{width:min(86vw,600px,72vh);animation:drop 1.5s steps(20) both;transform-origin:50% 0;margin-top:clamp(-84px,-9vh,-20px)}
+#inside>*:not(h2){animation:up .5s steps(6) .8s both}
+.row{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+a,button{font-family:"Jersey 20","DotGothic16",ui-monospace,Menlo,Consolas,monospace}
+.row a{display:block;padding:10px 26px 12px;font-size:28px;line-height:1.1;text-decoration:none;border:3px solid #14121a}
+.row small{display:block;font:15px/1.4 "DotGothic16",ui-monospace,Menlo,Consolas,monospace}
+.do{background:#a8423f;color:#fff6e0;box-shadow:inset 0 3px 0 #cf6a5a,inset 0 -5px 0 #7c2b30}.alt{background:#d9ceb0;color:#2a2028;box-shadow:inset 0 3px 0 #f3ead0,inset 0 -5px 0 #ab9d7e}
+.row a:hover{filter:brightness(1.1)}.row a:active{transform:translateY(3px)}
+.more{color:#f0cf7a;background:#0c0e1cd9;padding:2px 12px 4px;font-size:21px;text-underline-offset:4px}
+:focus-visible{outline:3px solid #ffe28a;outline-offset:4px}
+#gift{position:absolute;z-index:3;background:none;border:0;cursor:pointer;display:flex;align-items:flex-end;justify-content:center;touch-action:manipulation}
+#gift span{transform:translateY(120%);background:#a8423f;color:#fff6e0;font-size:26px;padding:6px 20px 8px;border:3px solid #14121a;box-shadow:inset 0 3px 0 #cf6a5a,inset 0 -4px 0 #7c2b30;white-space:nowrap}#gift:hover span{filter:brightness(1.12)}
+#says{position:absolute;z-index:2;transform:translate(-50%,-100%);background:#efe6cc;color:#231c22;border:3px solid #14121a;padding:6px 12px 8px;font-size:17px;line-height:1.35;width:max-content;max-width:min(270px,60vw);text-align:center;pointer-events:none}
+#says:after{content:"";position:absolute;left:50%;bottom:-11px;margin-left:-5px;width:10px;height:8px;background:#efe6cc;border:3px solid #14121a;border-top:0}
+#how{max-width:760px;margin:0 auto;padding:56px 22px 90px;font-size:19px;line-height:1.6}#how h2{font:400 40px/1.1 "Jersey 20","DotGothic16",ui-monospace,monospace;color:#f0cf7a;margin-bottom:22px}
+#how ol{padding:0;list-style:none;counter-reset:n;display:grid;gap:14px;margin-bottom:26px}#how li{counter-increment:n;position:relative;padding:14px 18px 16px 70px;background:#efe6cc;color:#2a2028;border:3px solid #14121a;box-shadow:5px 5px 0 #0006}
+#how li:before{content:counter(n);position:absolute;left:18px;top:8px;font:400 44px/1 "Jersey 20",ui-monospace,monospace;color:#a8423f}#how i{font-style:normal;color:#8c2f33}#how p{margin-top:10px;color:#d9d0be}
+[hidden]{display:none!important}
+@keyframes drop{0%{transform:translateY(-100%) rotate(-3deg)}35%{transform:rotate(2deg)}60%{transform:rotate(-1deg)}80%{transform:rotate(.5deg)}100%{transform:none}}@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(max-width:600px){.row{flex-direction:column;width:100%;max-width:320px}.row a{padding:9px 18px 11px}#hello p,#inside p{font-size:17px}}
+@media(max-height:620px){#inside h2{width:min(80vw,420px)}#inside p{font-size:16px}.row a{font-size:23px;padding:6px 18px 8px}}
+@media(prefers-reduced-motion:reduce){#inside h2,#inside>*{animation:none!important}html{scroll-behavior:auto}}
